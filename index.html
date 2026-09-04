@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="pt">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Calculator 😘</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="calculator">
+        <h1>🌷Rebeca's Calculator💖</h1>
+        <p class="screen"></p>
+        <hr>
+        <table>
+            <tr>
+                <td><button onclick="limpar()">C</button></td>
+                <td><button onclick="digito('(')">(</button></td>
+                <td><button onclick="digito(')')">)</button></td>
+                <td><button onclick="digito('/')">/</button></td>
+            </tr>
+            <tr>
+                <td><button onclick="digito('7')">7</button></td>
+                <td><button onclick="digito('8')">8</button></td>
+                <td><button onclick="digito('9')">9</button></td>
+                <td><button onclick="digito('*')">X</button></td>
+            </tr>
+            <tr>
+                <td><button onclick="digito('4')">4</button></td>
+                <td><button onclick="digito('5')">5</button></td>
+                <td><button onclick="digito('6')">6</button></td>
+                <td><button onclick="digito('-')">-</button></td>
+            </tr>
+            <tr>
+                <td><button onclick="digito('1')">1</button></td>
+                <td><button onclick="digito('2')">2</button></td>
+                <td><button onclick="digito('3')">3</button></td>
+                <td><button onclick="digito('+')">+</button></td>
+            </tr>
+            <tr>
+                <td><button onclick="digito('.')">.</button></td>
+                <td><button onclick="digito('0')">0</button></td>
+                <td><button onclick="apagar()">E</button></td>
+                <td><button onclick="calcular()">=</button></td>
+            </tr>
+        </table>
+    </div>
+    <div class="footer">
+        <p>&copy;2026 - Todos os direitos reservados a desenvolvedora<span> Rebeca Kanzi</span></p>
+        <p>Visite e siga as minhas redes sociais:</p>
+        <ul>
+            <li><a href="#">No GitHub</a></li> e 
+            <li><a href="#">No Instagram</a></li>
+        </ul>
+        <p>Entre em contacto comigo através do meu email: <address>rebeccamanuelkanzi@gmail.com</address></p>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
